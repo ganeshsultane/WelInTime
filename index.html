@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Nikita ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container">
+        <div class="heart">❤️</div>
+        <div class="heart">💖</div>
+        <div class="heart">💕</div>
+        <div class="heart">🥰</div>
+    </div>
+
+    <div class="container">
+        <h1>Hey Nikita ❤️</h1>
+        <p class="question">Will you be Ganesh’s Valentine forever?</p>
+
+        <div class="buttons">
+            <button id="yes" onclick="showLove()">Yes 💖</button>
+            <button id="no">No 😜</button>
+        </div>
+
+        <div id="message" class="hidden">
+            <h2>My heart is yours 💕</h2>
+            <p>
+                Every moment with you feels like coming home. ❤️<br><br>
+                <strong>What I promise you:</strong><br>
+                • To hold you close through every season 🌸<br>
+                • To share life's sweetest moments together 🌙<br>
+                • To be your partner in everything 🤝<br>
+                • To love you more with each passing day 💫
+            </p>
+            <button id="nextBtn" onclick="showValentine()">Next ➡️</button>
+        </div>
+
+        <div id="valentineScreen" class="hidden">
+            <div class="big-message">
+                <span class="word">Happy</span>
+                <span class="word">Valentine's</span>
+                <span class="word">Day</span>
+                <span class="word">My</span>
+                <span class="word">Love!</span>
+                <span class="emoji">❤️</span>
+            </div>
+            
+            <p class="subtitle">Click on each memory to relive our beautiful journey! 💕</p>
+            
+            <div class="memory-boxes">
+                <div class="memory-box" onclick="revealMemory(1)">
+                    <div class="box-front">💍 Our First Meeting</div>
+                    <div class="box-back hidden">Remember when we met at the jewelry shop for the first time? ✨ Little did we know, we were choosing each other for life! 💎</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(2)">
+                    <div class="box-front">🍻 Talli Bar Days</div>
+                    <div class="box-back hidden">Those magical days when we first met in Baner at Talli bar! 🌟 The beginning of our forever story! 🥂</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(3)">
+                    <div class="box-front">🌙 3 AM Talks</div>
+                    <div class="box-back hidden">Those endless courtship days and 3 AM talks! 📞💬 We could talk forever and never run out of things to say! 🌃✨</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(4)">
+                    <div class="box-front">🏖️ Honeymoon Bliss</div>
+                    <div class="box-back hidden">Those unforgettable honeymoon memories! 🌺🛏️ Just us, love, and endless happiness! 😍💕</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(5)">
+                    <div class="box-front">🏡 First Home</div>
+                    <div class="box-back hidden">How we settled in Pune and made our first home in Sanghvi! 🏠💑 Building our dreams together, one day at a time! ✨</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(6)">
+                    <div class="box-front">👶 Becoming Parents</div>
+                    <div class="box-back hidden">How we fought and some fights made us parents! 😂🤰 Best "argument" result ever! 👨‍👩‍👧 Our little Avinya! 💝</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(7)">
+                    <div class="box-front">🏘️ New Home</div>
+                    <div class="box-back hidden">How we settled our new home with so much love! 🏡💕 Every corner filled with our memories and dreams! 🌈</div>
+                </div>
+                <div class="memory-box" onclick="revealMemory(8)">
+                    <div class="box-front">💑 Our Journey</div>
+                    <div class="box-back hidden">How it's still going with lots of fights, love, care and respect! 😤❤️🤗 Through thick and thin, forever together! 💪💕</div>
+                </div>
+            </div>
+            
+            <button id="finalBtn" onclick="showFinalQuestion()">Continue to Something Special ✨</button>
+        </div>
+
+        <div id="finalScreen" class="hidden">
+            <div class="big-message">
+                <span class="word">Will</span>
+                <span class="word">You</span>
+                <span class="word">Be</span>
+                <span class="word">My</span>
+                <span class="word">Well</span>
+                <span class="word">in</span>
+                <span class="word">Time</span>
+                <span class="emoji">💍</span>
+            </div>
+            <p class="subtitle">For the rest of our lives? 💕</p>
+            
+            <div class="buttons final-buttons">
+                <button id="finalYes" onclick="showConfirmation()">Yes Forever! 💖</button>
+                <button id="finalNo" onclick="noNotAllowed()">No 😜</button>
+            </div>
+            
+            <div id="confirmation" class="hidden">
+                <h2>💕 Be with me for the rest of life? 💕</h2>
+                <p class="confirm-text">This is forever, my love! ✨</p>
+                <button onclick="finalYes()">Yes, Always & Forever! 💍</button>
+            </div>
+            
+            <div id="finalMessage" class="hidden">
+                <h2>🎉 You Made My Life Complete! 🎉</h2>
+                <p class="final-text">
+                    Thank you for being my Well in Time, my Valentine, my everything! ❤️<br><br>
+                    Here's to forever with you, Nikita! 🥂<br>
+                    I love you more than words can say! 💕💕💕<br><br>
+                    - Your Ganesh 💖
+                </p>
+            </div>
+        </div>
+
+        <h2 class="gallery-title">Our Memories 📸</h2>
+        <div class="gallery">
+            <img src="photos/20210725_112747.jpg" alt="Memory 1">
+            <img src="photos/20220126_125110.jpg" alt="Memory 2">
+            <img src="photos/20220214_214205.jpg" alt="Memory 3">
+            <img src="photos/20250917_203444.jpg" alt="Memory 4">
+        </div>
+
+        <div class="timeline">
+            <h2>Our Journey ❤️</h2>
+            <p>Engaged on 1 March 2021</p>
+            <p>Married on 4th June 2021</p>
+            <p>Settle with love and become three with Cute Avinya on 28th Feb 2024</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
